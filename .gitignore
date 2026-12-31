@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Songs
+*.mp3
+*.wav
+*.m4a
+*.flac
